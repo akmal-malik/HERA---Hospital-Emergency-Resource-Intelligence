@@ -1,17 +1,36 @@
 # HERA — Hospital Emergency & Resource Intelligence Platform
 
-**An integrated blood-bank intelligence and resource optimization platform combining C++17, Python, MySQL, and Streamlit.**
+**An integrated blood-bank intelligence and resource optimization platform built with C++17, Python, MySQL, and Streamlit.**
 
-HERA is a data-driven prototype designed to explore blood-bank inventory management, First-Expiry-First-Out (FEFO) allocation, demand forecasting, shortage and expiry risk analysis, and inter-hospital resource redistribution.
+HERA is an academic research prototype that explores how software engineering, data analytics, and machine learning can support blood-bank inventory management and resource planning.
 
-The platform combines a C++ inventory engine with Python-based analytics and forecasting, backed by a MySQL database and an interactive Streamlit dashboard.
+It combines a C++ inventory engine, Python-based analytics and forecasting, a relational MySQL database, and an interactive Streamlit dashboard.
 
-> **Project status:** Academic / research prototype. Uses synthetic hospital and blood-bank data. Not intended for clinical use or real-world medical decision-making.
+> **Project status:** Academic / research prototype. Uses synthetic operational data and experimental analytical models. Not intended for clinical use or real-world medical decision-making.
+
+---
+
+## Project Highlights
+
+- **Inventory Intelligence:** Hospital-wise blood inventory monitoring and expiry analysis.
+- **C++ FEFO Engine:** Expiry-aware inventory selection and transactional allocation workflows.
+- **Demand Forecasting:** Evaluation of statistical and machine-learning forecasting approaches.
+- **Operational Risk Analysis:** Shortage identification, expiry risk assessment, and forecast error analysis.
+- **Resource Optimization:** Experimental replenishment and inter-hospital redistribution recommendations.
+- **Interactive Analytics:** Multi-page Streamlit dashboard integrating operational and analytical insights.
+
+## Platform Preview
+
+![HERA Home Dashboard](HERA-Image/Home/Home.jpg)
+
+*HERA's interactive dashboard provides an overview of inventory, demand, forecasting performance, and operational risk.*
 
 ---
 
 ## Table of Contents
 
+- [Project Highlights](#project-highlights)
+- [Platform Preview](#platform-preview)
 - [Project Overview](#project-overview)
 - [Platform Screenshots](#platform-screenshots)
 - [Key Features](#key-features)
@@ -21,10 +40,12 @@ The platform combines a C++ inventory engine with Python-based analytics and for
 - [Forecasting Results](#forecasting-results)
 - [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
-- [Database Configuration](#database-configuration)
 - [Running the C++ Engine](#running-the-c-engine)
+- [Database Configuration](#database-configuration)
 - [Limitations](#limitations)
 - [Future Improvements](#future-improvements)
+- [Documentation](#documentation)
+- [Author](#author)
 
 ---
 
@@ -44,8 +65,9 @@ The project is organized around four major components:
 
 ## Platform Screenshots
 
-The following screenshots showcase selected sections of the HERA platform.
-Additional dashboards, experiments, and functionality are available within the application.
+The following screenshots showcase the main interfaces of HERA, including inventory monitoring, administrative database views, and demand forecasting.
+
+
 
 ### 1. Home Dashboard
 
@@ -180,6 +202,8 @@ HERA includes exploratory data analysis and experimental research using syntheti
 
 ### Exploratory Data Analysis
 
+#### Demand Distribution
+
 **Blood-group demand**
 
 ![Blood Group Demand](dashboard/eda/01_blood_group_demand.png)
@@ -187,6 +211,8 @@ HERA includes exploratory data analysis and experimental research using syntheti
 **Hospital demand**
 
 ![Hospital Demand](dashboard/eda/02_hospital_demand.png)
+
+#### Operational Risk & Inventory Analysis
 
 **Shortage rate by blood group**
 
@@ -203,6 +229,8 @@ HERA includes exploratory data analysis and experimental research using syntheti
 **Expiry by blood group**
 
 ![Expiry Analysis](dashboard/eda/06_expiry_by_blood_group.png)
+
+#### Demand Trends
 
 **Weekly demand pattern**
 
@@ -261,7 +289,22 @@ HERA/
 │   │   └── utils/
 │   ├── eda/
 │   ├── forecasting_comparison/
-│   └── research and experiment outputs/
+│   ├── real_world/
+│   ├── day8_inventory_experiment/
+│   ├── day12_spike_model_comparison/
+│   ├── day13_hybrid_forecasting/
+│   ├── day14_validation/
+│   ├── day15_operational_risk/
+│   ├── delayed_delivery_experiment/
+│   ├── demand_spike_analysis/
+│   ├── forecast_error_analysis/
+│   ├── replenishment_policy_experiment/
+│   ├── rolling_monthly_validation/
+│   ├── transfer_divergence_diagnostic/
+│   ├── transfer_impact_breakdown/
+│   ├── transfer_policy_experiment/
+│   ├── transfer_threshold_multiseed/
+│   └── transfer_threshold_sensitivity/
 │
 ├── data/
 │   ├── raw/
@@ -270,7 +313,7 @@ HERA/
 │   └── real_world/
 │
 ├── docs/
-│   └── research and experiment documentation
+│   └── *.md
 │
 ├── models/
 │
@@ -288,6 +331,10 @@ HERA/
 │   ├── 01_create_database.sql
 │   ├── 02_create_tables.sql
 │   └── 03_seed_reference_data.sql
+│
+├── tests/
+├── config/
+├── HERA-Image/
 │
 ├── .env.example
 ├── .gitignore
@@ -312,7 +359,7 @@ HERA/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/akmal-malik/HERA---Hospital-Emergency-Resource-Intelligence.git
+git clone https://github.com/akmal-malik/HERA---Hospital-Emergency-Resource-Intelligence.git HERA
 cd HERA
 ```
 
@@ -356,7 +403,7 @@ Replace `YOUR_USERNAME` with your MySQL username.
 
 The seed script creates synthetic hospital reference records and blood-group reference data.
 
-The Python dashboard also uses CSV files stored in the repository for its analytics and forecasting pages.
+Several analytics and forecasting pages use CSV files stored in the repository and can be explored without a database connection. Some inventory and administration pages connect to a separate `hera_test` database. The three setup scripts above initialize `hera`, not `hera_test`, so those database-backed pages require separate test-database configuration.
 
 ### 6. Launch the Streamlit Dashboard
 
@@ -434,7 +481,7 @@ Typical local defaults are `33060` for MySQL X Protocol and `3306` for the class
 HERA is an experimental academic prototype, not a production hospital information system.
 
 - The operational datasets are synthetic and do not represent actual patient or hospital records.
-- Research-based aggregate data is kept separate from synthetic operational records.
+- Publicly sourced aggregate research data is maintained separately from synthetic operational datasets.
 - Forecasting performance depends on the dataset, validation period, and assumptions used.
 - Safety-stock and emergency-buffer values are experimental assumptions.
 - The prototype does not establish clinical suitability or validate medical decisions.
@@ -443,7 +490,7 @@ HERA is an experimental academic prototype, not a production hospital informatio
 
 ## Future Improvements
 
-- Deploy a secure, interactive cloud-hosted demonstration.
+- Develop a secure, interactive cloud-hosted demonstration environment.
 - Improve authentication and role-based access control.
 - Expand automated C++ and Python test coverage.
 - Improve cross-platform CMake configuration.
