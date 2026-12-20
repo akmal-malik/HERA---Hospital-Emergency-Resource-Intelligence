@@ -13,6 +13,7 @@ The platform combines a C++ inventory engine with Python-based analytics and for
 ## Table of Contents
 
 - [Project Overview](#project-overview)
+- [Platform Screenshots](#platform-screenshots)
 - [Key Features](#key-features)
 - [Technology Stack](#technology-stack)
 - [System Architecture](#system-architecture)
@@ -39,6 +40,40 @@ The project is organized around four major components:
 2. **Python Analytics Layer:** Processes historical data, performs exploratory analysis, evaluates forecasting models, and generates optimization recommendations.
 3. **MySQL Database:** Stores hospitals, blood groups, blood units, inventory snapshots, demand history, and operational records.
 4. **Streamlit Dashboard:** Provides interactive pages for inventory intelligence, forecasting, risk analysis, and recommendations.
+
+
+## Platform Screenshots
+
+The following screenshots showcase selected sections of the HERA platform.
+Additional dashboards, experiments, and functionality are available within the application.
+
+### 1. Home Dashboard
+
+![HERA Home Dashboard](HERA-Image/Home/Home.jpg)
+
+![HERA Home Dashboard — Alternative View](HERA-Image/Home/Home-1.jpg)
+
+### 2. Blood Inventory
+
+![Blood Inventory — Overview](HERA-Image/Blood-Inventory/Blood-3.png)
+
+![Blood Inventory — View 2](HERA-Image/Blood-Inventory/Boold-1.jpeg)
+
+![Blood Inventory — View 3](HERA-Image/Blood-Inventory/Blood-2.jpeg)
+
+### 3. Admin Panel
+
+![HERA Admin Panel](HERA-Image/Admin/Admin-1.png)
+
+### 4. Demand Forecasting
+
+![Demand Forecasting — Overview](HERA-Image/Demand_forecasting/Demand-1.png)
+
+![Demand Forecasting — View 2](HERA-Image/Demand_forecasting/Demand-2.png)
+
+![Demand Forecasting — View 3](HERA-Image/Demand_forecasting/Demand-3.png)
+
+---
 
 ## Key Features
 
