@@ -1,0 +1,8 @@
+metric,value,unit,status,source_url,doi
+Facilities included,251.0,facilities,Observed study sample,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Beds in included facilities,51562.0,beds,Observed study sample,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Whole-blood demand across included facilities,474627.0,units,Observed study sample,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Estimated national whole-blood demand,14.61,million units,Extrapolated national estimate,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+"Estimated demand per bed, crude",9.2,units per bed per year,Reported estimate,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+"Estimated demand per bed, bed-occupancy adjusted",11.2,units per bed per year,Reported estimate,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+"National demand met by supply (overall, rounded)",93.0,percent,Rounded figure in abstract,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951

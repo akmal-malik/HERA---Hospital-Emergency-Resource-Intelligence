@@ -1,0 +1,6 @@
+,unfulfilled_demand,unfulfilled_demand,unfulfilled_demand,unfulfilled_demand,fulfillment_rate_pct,fulfillment_rate_pct,fulfillment_rate_pct,fulfillment_rate_pct,expired_units,expired_units,expired_units,expired_units,transfer_in,transfer_in,transfer_in,transfer_in,stockout_records,stockout_records,stockout_records,stockout_records,ending_inventory,ending_inventory,ending_inventory,ending_inventory,transfused,transfused,transfused,transfused
+,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max
+donor_reserve_threshold,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+20,416.2,55.3289,338,538,99.357,0.0834,99.1718,99.4752,2642.4,62.5232,2553,2728,165.8,29.6528,128,215,136.2,13.3066,111,159,236539.9,406.1482,235993,237218,64285.1,248.5292,63890,64684
+25,415.6,56.3485,330,535,99.3579,0.0852,99.1764,99.4876,2639.2,61.7932,2556,2722,104.8,17.7439,81,132,136.3,15.4779,109,164,236425.7,477.9,235491,237070,64285.7,250.2102,63892,64700
+30,417.7,56.9601,330,536,99.3546,0.0862,99.1749,99.4876,2637.9,63.3797,2557,2724,74.7,11.8982,55,93,136.9,15.7723,110,165,236387.5,490.8589,235435,237049,64283.6,251.738,63883,64698

@@ -1,0 +1,5 @@
+specialty,reported_national_demand_million_units,reported_share_of_total_demand_percent,observation_granularity,value_status,source_url,doi
+Medicine,6.0,41.2,National annual estimate,Rounded value reported in article text,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Surgery,4.1,27.9,National annual estimate,Rounded value reported in article text,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Obstetrics and gynecology,3.3,22.4,National annual estimate,Rounded value reported in article text,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Pediatrics,1.2,8.5,National annual estimate,Rounded value reported in article text,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951

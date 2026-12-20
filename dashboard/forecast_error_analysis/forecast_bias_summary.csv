@@ -1,0 +1,4 @@
+error_direction,observations,actual_demand,mean_absolute_error,mean_signed_error
+Exact forecast,31,131,0.0,0.0
+Overforecast,654,1708,1.7112276103101791,1.7112276103101791
+Underforecast,515,3315,2.2005547850208043,-2.2005547850208043

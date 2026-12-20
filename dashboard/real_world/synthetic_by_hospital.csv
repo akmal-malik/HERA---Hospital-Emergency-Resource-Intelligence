@@ -1,0 +1,6 @@
+hospital_id,records,requested,transfused,unfulfilled,expired,emergency_requests,transferred_in,transferred_out,unfulfilled_rate_percent,fulfillment_rate_percent,hospital_type
+1,2920,16386,16345,41,669,1037,19,80,0.25,99.75,TERTIARY
+2,2920,12722,12692,30,571,621,25,27,0.24,99.76,GENERAL
+3,2920,16382,16249,133,542,2052,16,35,0.81,99.19,TRAUMA
+4,2920,12290,12170,120,506,1208,33,13,0.98,99.02,MATERNITY
+5,2920,6877,6831,46,297,284,62,0,0.67,99.33,COMMUNITY

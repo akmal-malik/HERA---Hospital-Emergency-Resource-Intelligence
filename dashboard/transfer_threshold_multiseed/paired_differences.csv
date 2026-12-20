@@ -1,0 +1,15 @@
+comparison,metric,mean_paired_difference,std_paired_difference,seeds_improved,seeds_unchanged,seeds_worsened
+25 vs 20,unfulfilled_demand,-0.6,10.38374798530002,6,0,4
+25 vs 20,fulfillment_rate_pct,0.0009196653150596035,0.01603269290478851,6,0,4
+25 vs 20,expired_units,-3.2,7.656515018088989,7,0,3
+25 vs 20,transfer_in,-61.0,16.11762320498211,10,0,0
+25 vs 20,stockout_records,0.1,2.923088169119167,4,1,5
+25 vs 20,ending_inventory,-114.2,183.3404847090062,8,0,2
+25 vs 20,transfused,0.6,10.38374798530002,4,0,6
+30 vs 20,unfulfilled_demand,1.5,13.285330255586423,5,0,5
+30 vs 20,fulfillment_rate_pct,-0.0023335974535640958,0.020538325981409845,5,0,5
+30 vs 20,expired_units,-4.5,7.6194196337749736,8,0,2
+30 vs 20,transfer_in,-91.1,21.44476107998823,10,0,0
+30 vs 20,stockout_records,0.7,3.622460796505909,4,0,6
+30 vs 20,ending_inventory,-152.4,167.40980988115496,8,0,2
+30 vs 20,transfused,-1.5,13.285330255586423,5,0,5

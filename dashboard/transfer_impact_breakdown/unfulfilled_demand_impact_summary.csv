@@ -1,0 +1,27 @@
+dimension,category,comparison,mean_change,std_change,seeds_improved,seeds_unchanged,seeds_worsened
+blood_group,A+,25 vs 20,0.0,0.0,0,10,0
+blood_group,A+,30 vs 20,0.0,0.0,0,10,0
+blood_group,A-,25 vs 20,0.0,0.0,0,10,0
+blood_group,A-,30 vs 20,0.0,0.0,0,10,0
+blood_group,AB+,25 vs 20,-1.7,7.775317071062474,6,0,4
+blood_group,AB+,30 vs 20,0.3,11.055918475338597,6,0,4
+blood_group,AB-,25 vs 20,0.0,0.0,0,10,0
+blood_group,AB-,30 vs 20,0.0,0.0,0,10,0
+blood_group,B+,25 vs 20,-0.5,1.5811388300841898,1,9,0
+blood_group,B+,30 vs 20,-0.4,1.646545204697129,1,8,1
+blood_group,B-,25 vs 20,0.0,0.0,0,10,0
+blood_group,B-,30 vs 20,0.0,0.0,0,10,0
+blood_group,O+,25 vs 20,0.0,0.0,0,10,0
+blood_group,O+,30 vs 20,0.0,0.0,0,10,0
+blood_group,O-,25 vs 20,1.6,4.812021982031623,2,2,6
+blood_group,O-,30 vs 20,1.6,4.812021982031623,2,2,6
+hospital_id,1,25 vs 20,0.4,3.9496835316263,5,1,4
+hospital_id,1,30 vs 20,-0.2,4.366539438350084,6,0,4
+hospital_id,2,25 vs 20,0.0,3.496029493900505,4,2,4
+hospital_id,2,30 vs 20,-0.1,3.573047252229764,4,2,4
+hospital_id,3,25 vs 20,1.6,6.05896947600094,4,0,6
+hospital_id,3,30 vs 20,0.8,6.124631508189787,4,0,6
+hospital_id,4,25 vs 20,0.1,2.7264140062238043,3,4,3
+hospital_id,4,30 vs 20,2.3,4.571651780264984,2,3,5
+hospital_id,5,25 vs 20,-2.7,5.696977756280567,7,0,3
+hospital_id,5,30 vs 20,-1.3,6.65081448646204,8,0,2

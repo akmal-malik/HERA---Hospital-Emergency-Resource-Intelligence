@@ -1,0 +1,4 @@
+policy,records,requested,transfused,unfulfilled_demand,fulfillment_rate_pct,expired_units,transfer_in,transfer_out,stockout_records,ending_inventory,donor_reserve_threshold
+reserve_20,14600,64640,64264,376,99.41831683168317,2697,158,158,130,237179,20
+reserve_25,14600,64640,64274,366,99.43378712871286,2708,103,103,126,236965,25
+reserve_30,14600,64640,64279,361,99.44152227722772,2707,71,71,125,237049,30

@@ -1,0 +1,4 @@
+threshold_std,observations,random_forest_selected,moving_average_selected,random_forest_selection_pct
+0.5,1200,362,838,30.166666666666668
+1.0,1200,231,969,19.25
+1.5,1200,159,1041,13.25

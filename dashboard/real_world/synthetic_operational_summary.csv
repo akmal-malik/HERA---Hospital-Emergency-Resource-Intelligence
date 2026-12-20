@@ -1,0 +1,17 @@
+metric,value,unit
+Records,14600,rows
+Unique hospitals,5,hospitals
+Unique blood groups,8,groups
+Unique dates,365,days
+First date,2025-01-01,date
+Last date,2025-12-31,date
+Total requested,64657,units
+Total transfused,64287,units
+Total unfulfilled demand,370,units
+Total expired,2585,units
+Total emergency requests,5202,requests
+Total transferred in,155,units
+Total transferred out,155,units
+Transfused / requested,99.43,%
+Unfulfilled / requested,0.57,%
+Expired / transfused,4.02,%

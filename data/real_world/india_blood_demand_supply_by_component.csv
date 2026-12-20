@@ -1,0 +1,6 @@
+component,reported_national_demand_million_units,reported_supply_as_percent_of_demand,reported_utilization_as_percent_of_supply,observation_granularity,value_status,source_table,source_url,doi
+Whole blood,6.35,92.6,98.7,National annual estimate,Reported in article text,Table 5 / Results,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Red cell concentrates,6.61,91.7,99.2,National annual estimate,Reported in article text,Table 5 / Results,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Plasma,2.21,86.0,96.8,National annual estimate,Reported in article text,Table 5 / Results,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Platelets,2.0,77.5,97.6,National annual estimate,Reported in article text,Table 5 / Results,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
+Cryoprecipitate,0.22,92.1,94.6,National annual estimate,Reported in article text,Table 5 / Results,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265951,10.1371/journal.pone.0265951
